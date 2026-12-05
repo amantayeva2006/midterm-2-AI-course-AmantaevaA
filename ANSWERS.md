@@ -1,4 +1,3 @@
-
 # Midterm 2: answers
 
 GitHub username: amantayeva2006
