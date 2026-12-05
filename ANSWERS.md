@@ -2,7 +2,9 @@
 # Midterm 2: answers
 
 GitHub username: amantayeva2006
+
 Session code: COMET-33
+
 Fingerprint: 2ede147e
 
 > Fill in the three lines above from `my_data/DATA.md`. Do not rename headings or table columns: a script reads the numbers.
